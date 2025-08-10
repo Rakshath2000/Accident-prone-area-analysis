@@ -1,0 +1,331 @@
+:root {
+    --primary-color: #ff0000;    /* Red */
+    --secondary-color: lab(95.32% 2.35 0.82);  /* Black */
+}
+
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: #ff0000;
+    background-color: hsl(0, 0%, 100%);
+    padding-top: 76px;
+}
+
+/* Remove smooth scrolling */
+html {
+    scroll-behavior: auto;
+}
+
+/* Navigation */
+.navbar {
+    background-color: hsl(0, 30%, 95%);
+    box-shadow: 0 2px 10px rgba(255, 0, 0, 0.2);
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: #ff0000 !important;
+    font-weight: bold;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+}
+
+.cmrit-logo {
+    height: 25px;
+    width: auto;
+    margin-right: 8px;
+    border-radius: 3px;
+}
+
+.navbar-brand:hover .cmrit-logo {
+    transform: scale(1.05);  /* Slight zoom on hover */
+}
+
+/* Footer Logo Update */
+.footer-logo {
+    height: 50px;  /* Increased footer logo size */
+    width: auto;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    transition: var(--transition);
+}
+
+.footer-logo:hover {
+    transform: scale(1.05);  /* Slight zoom on hover */
+}
+
+.nav-link {
+    color: #ff0000 !important;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+.dashboard-btn {
+    background-color: #ff0000;
+    color: #000000 !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+.dashboard-btn:hover {
+    background-color: #cc0000;  /* Darker red */
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
+                url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: calc(100vh - 76px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff0000;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Make sure the image path is correct by checking if it exists */
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 4rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #ff0000;
+}
+
+.hero .lead {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #ff0000;
+}
+
+.hero .lead span {
+    color: #ff0000;
+    font-weight: 700;
+}
+
+.btn-primary {
+    background-color: #ff0000;
+    border: none;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    color: hsla(0, 0%, 100%, 0.945);
+}
+
+/* Sections */
+.section-padding {
+    padding: 60px 0;
+    margin: 0;
+    background-color: #000000;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ff0000;
+    font-weight: bold;
+    font-size: 2.5rem;
+    padding: 20px 0;
+}
+
+/* Feature Boxes */
+.feature-box {
+    text-align: center;
+    padding: 30px;
+    background: hsl(0, 0%, 100%);
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.feature-box i {
+    font-size: 40px;
+    color: #ff0000;
+    margin-bottom: 20px;
+}
+
+.feature-box h3 {
+    color: #ff0000;
+    margin: 15px 0;
+    font-size: 24px;
+}
+
+.feature-box p {
+    color: #ff0000;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+/* Statistics */
+.stat-box {
+    text-align: center;
+    padding: 30px;
+    background: lab(98.07% 0.67 0.22);
+    border: 2px solid #ff0000;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.stat-number {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #ff0000;
+}
+
+.stat-box h3 {
+    color: #ff0000;
+}
+
+.stat-box p {
+    color: #ff0000;
+}
+
+/* Contact Section */
+.contact-box {
+    background: #000000;
+    border: 2px solid #ff0000;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.team-member {
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 1px solid #ff0000;
+}
+
+.team-member h4 {
+    color: #ff0000;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.team-member i {
+    color: #ff0000;
+    margin-right: 10px;
+    font-size: 20px;
+}
+
+.team-member p {
+    color: #ff0000;
+    font-size: 18px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.973);
+    transition: all 0.3s ease;
+}
+
+/* Footer */
+footer {
+    background-color: #000000;
+    color: #ff0000;
+    padding: 50px 0;
+}
+
+.footer-contact {
+    margin-bottom: 20px;
+}
+
+.footer-contact strong {
+    color: #ff0000;
+}
+
+.footer-contact i {
+    margin-right: 10px;
+    color: #ff0000;
+}
+
+.footer-contact p {
+    color: #ff0000;
+    margin-bottom: 5px;
+    font-size: 14px;  /* Increased font size */
+}
+
+.footer-contact:hover {
+    background: #28a74533;
+    transition: all 0.3s ease;
+}
+
+.copyright {
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero .lead {
+        font-size: 1.2rem;
+    }
+    
+    .cmrit-logo {
+        height: 20px;
+    }
+    
+    .footer-logo {
+        height: 30px;
+    }
+}
+
+/* Awareness Section */
+#awareness {
+    padding: 60px 0;
+    background-color: #000000;
+}
+
+#awareness h2 {
+    color: #ff0000;
+    margin-bottom: 40px;
+}
+
+#awareness h3 {
+    color: #ff0000;
+    margin-bottom: 20px;
+}
+
+.list-group-item {
+    background-color: #000000;
+    color: #ff0000;
+    border: 1px solid #ff0000;
+    margin-bottom: 10px;
+    padding: 15px;
+}
+
+/* Update list styles */
+ul.list-group {
+    margin-bottom: 30px;
+} 
